@@ -402,7 +402,7 @@ ninja.data = [{
           title: '🚀 CrashChat released — A multitask framework for traffic crash video analysis. Code:...',
           description: "",
           section: "News",},{id: "news-crashchat-has-been-accepted-to-icpr-2026-code-arxiv",
-          title: '🎉 CrashChat has been accepted to ICPR 2026! Code       arXiv',
+          title: '🎉 CrashChat has been accepted to ICPR 2026! Code · arXiv',
           description: "",
           section: "News",},{id: "news-ccfm-collision-constrained-flow-matching-for-safety-critical-scenario-generation-eccv-2026-is-out-project-page-arxiv-code",
           title: '📄 CCFM: Collision-Constrained Flow Matching for Safety-Critical Scenario Generation (ECCV 2026) is out....',
