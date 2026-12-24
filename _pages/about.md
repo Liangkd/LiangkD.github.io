@@ -13,7 +13,7 @@ profile:
     <p>Department of Civil Engineering</p>
     <p>Stony Brook, NY, USA</p>
 
-selected_papers: false # turn on after you add your bib entries and mark selected
+selected_papers: true # turn on after you add your bib entries and mark selected
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -34,7 +34,10 @@ My research focuses on:
 - **End-to-end autonomous driving systems**, including **perception, planning, control, and testing**
 - **System-level evaluation** of autonomous driving technologies on transportation infrastructure and road network efficiency
 
-Currently, my colleagues and I are developing **CrashChat**, a multitask framework that leverages MLLMs for **traffic crash video analysis**, aiming to comprehensively understand accident scenarios and support **early risk anticipation and avoidance**.
+Recent work:
+- **[NACrash](https://liangkd.github.io/NACrash/)** (WACV 2027): a densely annotated North American crash video dataset and benchmark for MLLMs, with detailed crash-process descriptions, MMUCC-aligned crash attributes and 33,920 QA pairs.
+- **[CrashChat](https://github.com/Liangkd/CrashChat)** (ICPR 2026): a multimodal large language model for multitask traffic crash video analysis.
+- **[CCFM](https://kelisbu.github.io/CCFM_project/)** (ECCV 2026): collision-constrained flow matching for safety-critical scenario generation.
 
 If you have ideas, questions, or are interested in potential collaborations, feel free to reach out.
 
